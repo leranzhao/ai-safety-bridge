@@ -93,6 +93,7 @@ section[id] { scroll-margin-top: 1rem; }
   text-decoration: none;
 }
 .site-header nav a:hover { color: var(--white); text-decoration: underline; text-underline-offset: 0.45em; }
+.site-header nav .language-link { color: var(--mint); font-weight: 650; }
 
 .hero { padding: clamp(3.1rem, 7vw, 6.5rem) 0 clamp(2.9rem, 6vw, 5.4rem); }
 .hero-layout { display: grid; align-items: center; gap: clamp(2.2rem, 6vw, 6.1rem); }
@@ -111,6 +112,8 @@ section[id] { scroll-margin-top: 1rem; }
   font-weight: 400;
   letter-spacing: -0.075em;
 }
+:root[lang="en"] .hero h1 { letter-spacing: -0.045em; word-spacing: 0.06em; }
+:root[lang="en"] .hero-title-accent [lang="en"] { letter-spacing: -0.055em; }
 .hero-copy p {
   max-width: 24rem;
   margin-top: clamp(1.05rem, 3vw, 1.65rem);
@@ -118,6 +121,7 @@ section[id] { scroll-margin-top: 1rem; }
   font-size: clamp(1.04rem, 2.3vw, 1.19rem);
   line-height: 1.7;
 }
+:root[lang="en"] .hero-copy p { max-width: 28rem; }
 .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 0.7rem 1.4rem; margin-top: clamp(1.6rem, 4vw, 2.35rem); }
 .primary-link, .secondary-link { display: inline-flex; min-height: 2.9rem; align-items: center; font-size: 0.94rem; font-weight: 650; }
 .primary-link {
@@ -310,6 +314,8 @@ section[id] { scroll-margin-top: 1rem; }
   .header-layout { gap: 0.5rem; }
   .wordmark-symbol { flex-basis: 1.28rem; }
   .home-link { gap: 0.48rem; }
+  .site-header nav { gap: 0.55rem; }
+  .site-header nav a { font-size: 0.8rem; }
   .hero h1 { font-size: clamp(2rem, 10.6vw, 2.4rem); }
 }
 
