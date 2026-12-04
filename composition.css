@@ -55,6 +55,14 @@
 .composition .stat:first-child { padding-inline-start: 0; }
 .composition .stat + .stat { border-inline-start: 1px solid var(--rule, #cbd4c9); }
 
+.composition .stats-metrics-with-labs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+@media (max-width: 37.99rem) {
+  .composition .stats-metrics-with-labs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .composition .stats-metrics-with-labs .stat:nth-child(3) { border-inline-start: 0; padding-inline-start: 0; }
+  .composition .stats-metrics-with-labs .stat:nth-child(n + 3) { border-top: 1px solid var(--rule, #cbd4c9); }
+}
+
 .composition .stat-label {
   color: var(--muted, #435d54);
   font-size: clamp(0.76rem, 1.5vw, 0.96rem);
