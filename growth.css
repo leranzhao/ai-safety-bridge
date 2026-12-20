@@ -1,0 +1,52 @@
+.growth {
+  padding-block:clamp(46px,5vw,76px);
+  border-top:1px solid var(--rule);
+  display:grid;
+  grid-template-columns:32% minmax(0,1fr);
+  gap:6%;
+  align-items:center;
+  font-variant-numeric:tabular-nums;
+}
+.growth-kicker {display:flex;align-items:center;gap:11px;font-weight:700;font-size:16px;color:var(--teal)}
+.growth h2 {margin:16px 0 18px;line-height:1;white-space:nowrap;font-size:clamp(28px,2.65vw,39px)}
+.growth h2 span {display:inline-block;color:var(--teal);font:400 clamp(82px,8.8vw,128px)/.96 var(--display);letter-spacing:-.035em;margin-right:.05em}
+.growth-summary {font-size:clamp(17px,1.42vw,20px);max-width:19em;line-height:1.7;text-wrap:pretty}
+.growth-origin {margin-top:14px;font-size:14px;color:var(--muted);text-wrap:pretty}
+.growth-chart {position:relative;margin:0;min-width:0}
+.growth-data {margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none}
+.growth-data li {padding:6px 0;border-bottom:1px solid var(--rule)}
+.growth-data b {color:var(--teal)}
+.growth-chart.is-ready .growth-data {position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px}
+.growth-plot {display:block;width:100%;height:auto;touch-action:pan-y;cursor:crosshair;overflow:visible;user-select:none}
+.growth-plot text {fill:var(--muted);font:550 12px var(--body)}
+.growth-plot .value {fill:var(--ink);font-weight:750;font-size:15px}
+.growth-plot .last {fill:#006963;font-size:19px}
+.growth-controls {display:flex;gap:12px;align-items:center;margin-top:8px;padding-left:4px}
+.growth-controls output {display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted);margin-right:auto;white-space:nowrap}
+.growth-controls output::before {content:'';width:9px;height:9px;background:#ed9149;border-radius:50%}
+.growth-controls strong {font-size:16px;color:var(--ink);font-weight:700}
+.growth-controls button {appearance:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid #8aafac;color:var(--teal);background:transparent;cursor:pointer}
+.growth-controls button:hover,.growth-controls button:focus-visible {background:#e2f2ef}
+.growth-controls button svg {width:18px;height:18px}
+.growth-controls button:first-of-type svg {transform:rotate(180deg)}
+@media (min-width:761px) and (max-width:980px){
+  .growth {grid-template-columns:33% minmax(0,1fr);gap:4%}
+  html:lang(en) .growth h2 {font-size:36px}
+  .growth h2 span {font-size:74px}
+  .growth-summary {font-size:16px}
+}
+@media(max-width:760px){
+  .growth {grid-template-columns:1fr;gap:21px;padding-block:36px}
+  .growth-kicker {font-size:14px;gap:8px}
+  .growth-kicker svg {width:30px}
+  .growth h2 {margin:10px 0 12px}
+  .growth h2 span {font-size:78px}
+  .growth-summary {font-size:16px;max-width:32em;line-height:1.6}
+  .growth-origin {font-size:13px;margin-top:6px}
+  .growth-controls {gap:8px;margin-top:4px}
+  .growth-controls button {width:42px;height:42px}
+  .growth-controls output {gap:8px;font-size:13px}
+  .growth-plot text {font-size:11px}
+  .growth-plot .value {font-size:13px}
+  .growth-plot .last {font-size:17px}
+}
