@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 42" fill="none">
- <circle cx="26" cy="12" r="6" fill="#f29a4a"/>
- <g stroke="#005b5a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
- <path d="M3 25Q10 19 13 6Q26 34 39 6Q42 19 49 25M13 5v27M39 5v27M3 31Q26 27 49 31"/>
- <path stroke-width="1.85" d="M8 21v9m11-14v13m7-9v9m7-13v13m11-8v9"/>
- <path stroke-width="2.3" d="M6 36q5 3 10 0t10 0t10 0t10 0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 13 90 72"><title>AI Safety Bridge</title><circle cx="50" cy="31" r="10.4" fill="#FF983F"/>
+ <g stroke="#006B66" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M12 55Q23 47 27 24C32 44 41 51 50 51S68 44 73 24Q77 47 88 55"/>
+ <path d="M27 25V74M73 25V74"/>
+ <path d="M12 71Q50 57 88 71"/>
  </g></svg>
